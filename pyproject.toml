@@ -1,0 +1,35 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "rcrypto-r-silent-01"
+version = "0.0.1"
+description = "Post-quantum Double Ratchet & AEAD Cascade (ChaCha20-Poly1305 + AES-256-GCM) with encrypted headers, traffic shaping slicer, and zero-RAM key wiping."
+readme = "README.md"
+requires-python = ">=3.9"
+license = {text = "MIT"}
+authors = [
+    {name = "revazeru"}
+]
+keywords = ["cryptography", "post-quantum", "double-ratchet", "ml-kem", "x25519", "chacha20-poly1305", "aes-gcm", "e2ee"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Developers",
+    "Topic :: Security :: Cryptography",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+]
+dependencies = [
+    "cryptography>=44.0.0",
+]
+
+[project.urls]
+Homepage = "https://github.com/revazeru/rcrypto-r-silent-01"
+Repository = "https://github.com/revazeru/rcrypto-r-silent-01"
+
+[tool.setuptools]
+py-modules = ["rcrypto"]
